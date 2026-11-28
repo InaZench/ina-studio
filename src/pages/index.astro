@@ -23,7 +23,7 @@ const selectedWork = cmsWork.slice(0, 4);
 <!-- 22.11.2026: на компьютере ролик под шапкой (67 px) и целиком 16:9 — без обрезки сверху/снизу на широких экранах -->
 <!-- 28.11.2026 (по просьбе, вариант Б): вместо шоурила — промо INA во всю яркость, без затемнения; из надписей только «Scroll ↓» на ролике.
      Телефон: вертикальная версия промо 9:16 целиком (без обрезки краёв); компьютер: 16:9 целиком. Прежний шоурил: /0607.mp4, /hero-poster.jpg. -->
-<section class="relative w-full overflow-hidden bg-[#0E0E0E] pt-[55px] md:pt-[67px]">
+<section class="relative w-full overflow-hidden bg-[#F6FCFC] pt-[55px] md:pt-[67px]">
   <!-- 28.11.2026: на компьютере ролик в пропорции 2.4:1 (промо собрано кодом под неё, 2592×1080): ничего не обрезается, внизу окна виден следующий блок -->
   <div class="hero-frame relative w-full aspect-[9/16] md:aspect-[12/5]">
   <video
@@ -48,7 +48,7 @@ const selectedWork = cmsWork.slice(0, 4);
 </section>
 
   <!-- 22.11.2026: на телефоне блок проектов ближе к шоурилу (отступ 128 → 56 px, под заголовком 80 → 48 px) -->
-  <section class="bg-[#EFEAE0] px-6 md:px-10 pt-14 md:pt-44 pb-20 md:pb-28">
+  <section class="bg-[#EFEAE0] px-6 md:px-10 pt-14 md:pt-28 pb-20 md:pb-28">
     <div class="max-w-[1280px] mx-auto">
       <p data-reveal class="text-[10px] font-light tracking-[0.3em] pl-[0.3em] text-[#6B6458] uppercase text-center mb-10">
         Selected Work
@@ -57,13 +57,14 @@ const selectedWork = cmsWork.slice(0, 4);
         A selection of recent projects.
       </h2>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
+      <!-- 28.11.2026 (по просьбе): «лесенка» — каждая следующая карточка начинается под подписью предыдущей, поочерёдно слева/справа, расстояние везде одинаковое -->
+      <div class="flex flex-col gap-10 md:gap-16">
         {selectedWork.map((project, i) => (
           <a
             data-reveal
             style={`--d: ${(i % 2) * 180}ms`}
             href={`/${project.slug}/`}
-            class={`group block ${i % 2 === 1 ? "md:mt-32" : ""}`}
+            class={`group block md:w-[calc(50%-32px)] ${i % 2 === 1 ? "md:self-end" : "md:self-start"}`}
           >
             <!-- рамка неподвижна, при наведении картинка медленно приближается внутри неё -->
             <div
