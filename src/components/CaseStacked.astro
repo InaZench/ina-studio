@@ -21,6 +21,8 @@ const [phrase, ...rest] = (project.objective || "").split(/\n\s*\n/);
 const notes = rest.join("\n\n");
 // строки фразы и нот — отдельными элементами: переводчик браузера иначе сливает их в одну строку
 const phraseLines = phrase.split("\n").map((l) => l.trim()).filter(Boolean);
+// 28.11.2026 (по просьбе): короткая однострочная фраза (напр. «Abstract Forms») в большом пустом окне — крупнее
+const bigPhrase = phraseLines.length === 1 && phrase.trim().length <= 24;
 const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
 ---
 <h1 class="sr-only">{project.title}</h1>
@@ -46,7 +48,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
           <div class="hidden md:flex flex-col flex-1">
             <div style="flex: 0.553 1 0"></div>
             <!-- сдвиг = середина между краем экрана и вертикальным роликом минус центр колонки: 80px − (поле контейнера)/2 -->
-            <div data-reveal class="max-w-[540px] mx-auto text-center font-serif font-light text-[30px] leading-[1.55] text-[#8B6F47]" style="translate: clamp(-50px, calc(80px - max(40px, (100vw - 1140px) / 2) / 2), 60px) 0;">
+            <div data-reveal class:list={["max-w-[540px] mx-auto text-center font-serif font-light text-[#8B6F47]", bigPhrase ? "text-[56px] leading-[1.2]" : "text-[30px] leading-[1.55]"]} style="translate: clamp(-50px, calc(80px - max(40px, (100vw - 1140px) / 2) / 2), 60px) 0;">
               <p style="text-wrap: balance;">{phraseLines.map((l, i) => (<>{i > 0 && <br />}{l}</>))}</p>
               {notesLines.length > 0 && (
                 <div class="mt-[1.55em]">{notesLines.map((l) => (<p style="text-wrap: balance;">{l}</p>))}</div>
