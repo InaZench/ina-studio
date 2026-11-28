@@ -7,7 +7,10 @@ export default defineConfig({
   // 22.11.2026: страницы проектов перенесены с /work/<проект>/ на /<проект>/ — старые адреса ведут на новые
   redirects: {
     '/work': '/', '/about': '/', '/contact': '/',
-    '/work/cendreline': '/cendreline/',
+    '/work/cendreline': '/abstract-forms/',
+    // 28.11.2026: проект Cendreline снят с сайта, вместо него Abstract Forms
+    '/cendreline': '/abstract-forms/',
+    '/work/abstract-forms': '/abstract-forms/',
     '/work/goutte-d-aigue': '/goutte-d-aigue/',
     '/work/morning-to-night': '/morning-to-night/',
   },

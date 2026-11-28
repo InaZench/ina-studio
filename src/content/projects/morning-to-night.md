@@ -21,5 +21,5 @@ verticalPoster: /images/projects/morning-to-night-poster-9x16.jpg
 coverImage: /images/projects/morning-to-night-cover.jpg
 previewVideo: /videos/previews/morning-to-night.mp4
 pageLayout: stacked
-nextProject: cendreline
+nextProject: abstract-forms
 ---
