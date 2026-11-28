@@ -58,7 +58,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
           </div>
           <div class="flex flex-col md:block mt-2 md:mt-24 md:w-full md:max-w-[520px] md:[translate:var(--ax)_-53px]" style="--ax: calc(-1 * min(52px, max(12px, (100vw - 1140px) / 2 - 28px)));">
       {project.heroNote && (
-        <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] px-2 md:px-0 [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase order-2 mb-8 md:mb-12 md:w-full md:max-w-[520px]" style={`--n: ${project.heroNote.length}`}>{project.heroNote}</p>
+        <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] px-2 md:px-0 [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase order-2 mb-8 md:mb-12 md:w-full md:max-w-[520px]" style={`--n: ${project.heroNote.length}`}>{project.heroNote.split(" — ").map((part, i, a) => (<>{i > 0 && " "}<span class="note-part">{part}{i < a.length - 1 ? " —" : ""}</span></>))}</p>
       )}
       <div class="md:hidden order-1 text-center font-serif font-light text-[#8B6F47] mb-20">
         <p data-reveal class="text-[24px] leading-[1.45]" style="text-wrap: balance;"><span class="hdr-shine">{phraseLines.join(" ")}</span></p>
@@ -93,7 +93,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
         <div class="hidden md:block mb-24"><p data-reveal class="hidden md:block max-w-[540px] mx-auto text-center font-serif font-light text-[30px] leading-[1.55] text-[#8B6F47] whitespace-pre-line" style="text-wrap: balance;">{project.objective}</p></div>
         <div class="flex flex-col w-full md:max-w-[520px]">
       {project.heroNote && (
-        <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] px-2 md:px-0 [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase order-2 mb-8 md:mb-12 md:text-center" style={`--n: ${project.heroNote.length}`}>{project.heroNote}</p>
+        <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] px-2 md:px-0 [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase order-2 mb-8 md:mb-12 md:text-center" style={`--n: ${project.heroNote.length}`}>{project.heroNote.split(" — ").map((part, i, a) => (<>{i > 0 && " "}<span class="note-part">{part}{i < a.length - 1 ? " —" : ""}</span></>))}</p>
       )}
       <div class="md:hidden order-1 text-center font-serif font-light text-[#8B6F47] mb-20">
         <p data-reveal class="text-[24px] leading-[1.45] whitespace-pre-line" style="text-wrap: balance;">{phrase}</p>
@@ -136,7 +136,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
       <div class="md:flex-1 md:flex md:flex-col md:items-center"><div class="hidden md:block" style="flex: 0.3 1 0"></div><div data-reveal class="id-phrase text-center font-serif font-light text-[30px] md:text-[62px] leading-[1.2] md:leading-[1.12] text-[#8B6F47]">{phraseLines.map((l, i) => (<p class:list={["hdr-shine", i > 0 && "italic md:pl-[1.1em]"]} style="text-wrap: balance;">{l}</p>))}</div><div class="hidden md:block" style="flex: 0.7 1 0"></div></div>
       <div class="mt-14 md:mt-0">
         {project.heroNote && (
-          <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase mb-8 md:mb-12" style={`--n: ${project.heroNote.length}`}>{project.heroNote}</p>
+          <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase mb-8 md:mb-12" style={`--n: ${project.heroNote.length}`}>{project.heroNote.split(" — ").map((part, i, a) => (<>{i > 0 && " "}<span class="note-part">{part}{i < a.length - 1 ? " —" : ""}</span></>))}</p>
         )}
         <div data-reveal style="--d: 120ms" class="border-t border-black/[0.08]">
           <div class="border-b border-black/[0.08] py-4 flex justify-between items-baseline gap-4">
@@ -187,7 +187,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
     )}
     <div class="flex flex-col md:block md:col-start-1 md:row-start-2 mt-2 md:mt-24 md:self-end md:w-full md:max-w-[520px] md:-translate-y-[53px] md:-translate-x-[min(52px,max(12px,calc((100vw-1140px)/2-28px)))]">
       {project.heroNote && (
-        <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] px-2 md:px-0 [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase order-2 mb-8 md:mb-12 md:max-w-[520px]" style={`--n: ${project.heroNote.length}`}>{project.heroNote}</p>
+        <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] px-2 md:px-0 [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase order-2 mb-8 md:mb-12 md:max-w-[520px]" style={`--n: ${project.heroNote.length}`}>{project.heroNote.split(" — ").map((part, i, a) => (<>{i > 0 && " "}<span class="note-part">{part}{i < a.length - 1 ? " —" : ""}</span></>))}</p>
       )}
       <div class="md:hidden order-1 text-center font-serif font-light text-[#8B6F47] mb-20">
         <div data-reveal class="text-[24px] leading-[1.45]">{phraseLines.map((l) => (<p class="hdr-shine" style="text-wrap: balance;">{l}</p>))}</div>
@@ -277,9 +277,10 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
   @media (min-width: 768px) {
     /* 28.11.2026 (по просьбе): строка про ИИ всегда в одну строку по ширине Brief (как на Identity) — разрядка подстраивается под длину текста */
     .note-fit {
-      white-space: nowrap;
       letter-spacing: max(0.04em, min(0.18em, calc((min(520px, (min(100vw - 80px, 1140px) - 160px) * 7 / 12) - var(--n) * 5.95px) / var(--n))));
     }
+    /* части строки про ИИ (до и после тире) не рвутся внутри; если не помещаются вместе (длинный перевод) — встают в две строки */
+    .note-fit .note-part { display: inline-block; white-space: nowrap; }
     .id-phrase {
       --W: min(100vw - 80px, 1140px);
       --M: max(40px, (100vw - 1140px) / 2);
