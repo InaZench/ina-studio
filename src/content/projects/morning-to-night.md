@@ -5,7 +5,6 @@ year: '2026'
 eyebrow: SMARTPHONE CAMPAIGN
 caseNumber: '04'
 format: AI-generated social ad
-tools: Higgsfield, custom compositing
 delivery: '2026'
 objective: |-
   The whole city

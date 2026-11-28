@@ -5,7 +5,6 @@ year: '2026'
 eyebrow: 3D MOTION FILM
 caseNumber: '03'
 format: 3D motion film built in code
-tools: Remotion, Three.js, custom shaders
 delivery: '2026'
 objective: |-
   Abstract Forms
