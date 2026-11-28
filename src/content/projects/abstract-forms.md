@@ -22,5 +22,5 @@ previewVideo: /videos/previews/abstract-forms.mp4
 pageLayout: stacked
 heroPlayY: 72%
 verticalPlayY: 64%
-nextProject: goutte-d-aigue
+nextProject: identity-fitness
 ---

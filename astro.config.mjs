@@ -11,7 +11,10 @@ export default defineConfig({
     // 28.11.2026: проект Cendreline снят с сайта, вместо него Abstract Forms
     '/cendreline': '/abstract-forms/',
     '/work/abstract-forms': '/abstract-forms/',
-    '/work/goutte-d-aigue': '/goutte-d-aigue/',
+    '/work/goutte-d-aigue': '/identity-fitness/',
+    // 28.11.2026: проект Goutte d’Aigue снят с сайта, вместо него Identity Fitness
+    '/goutte-d-aigue': '/identity-fitness/',
+    '/work/identity-fitness': '/identity-fitness/',
     '/work/morning-to-night': '/morning-to-night/',
   },
   // 22.11.2026: стили встраиваются в каждую страницу — после обновления сайта старая страница из кэша
