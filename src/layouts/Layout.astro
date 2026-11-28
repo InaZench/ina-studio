@@ -13,7 +13,7 @@ const {
   projectNav = false,   // 23.11.2026: страницы проектов — шапка «☰ · INA · почта» и меню (главная — без изменений)
 } = Astro.props;
 // меню: проекты в том же порядке, что на главной
-const menuProjects = projectNav ? (await getCollection("projects")).map((e) => ({ slug: e.id, title: e.data.title })) : [];
+const menuProjects = projectNav ? (await getCollection("projects")).map((e) => ({ slug: e.id, title: e.data.homeTitle || e.data.title })) : [];
 const currentPath = Astro.url.pathname;
 // адрес страницы и картинки — полными ссылками (нужно мессенджерам и соцсетям для карточки ссылки)
 const canonical = new URL(Astro.url.pathname, Astro.site).href;

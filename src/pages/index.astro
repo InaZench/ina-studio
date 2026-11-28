@@ -5,8 +5,9 @@ import { getCollection } from "astro:content";
 
 const cmsEntries = await getCollection("projects");
 const cmsWork = cmsEntries.map((entry) => ({
-  title: entry.data.title,
-  client: `${entry.data.eyebrow} — ${entry.data.year}`,
+  // 28.11.2026 (по просьбе): под обложкой год не пишем; у карточки может быть своё название/подпись (homeTitle / homeSubtitle)
+  title: entry.data.homeTitle || entry.data.title,
+  client: entry.data.homeSubtitle || entry.data.eyebrow,
   slug: entry.id,
   coverImage: entry.data.coverImage,
   coverSquare: entry.data.coverSquare,

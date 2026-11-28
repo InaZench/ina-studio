@@ -29,6 +29,8 @@ const projects = defineCollection({
     verticalTitle: z.string().optional(),
     verticalCaption: z.string().optional(),
     coverImage: z.string().optional(),
+    homeTitle: z.string().optional(), // название под обложкой на главной, если отличается от title
+    homeSubtitle: z.string().optional(), // подпись под названием на главной (по умолчанию eyebrow)
     coverWide: z.string().optional(), // обложка 16:10 для карточки Next (если основная обложка — мозаика другого формата)
     coverSquare: z.string().optional(), // обложка 1:1 для телефона на главной (если основная 3:4 плохо режется в квадрат)
     previewVideo: z.string().optional(), // короткая беззвучная петля 16:10 для живого превью в Next project
