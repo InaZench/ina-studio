@@ -124,7 +124,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
 <!-- 28.11.2026: раскладка «только вертикальный ролик» (Identity Fitness): справа ролик 9:16 целиком в окне,
      слева сверху фраза, снизу строка про ИИ и Brief (низ Brief на уровне низа ролика). Телефон: ролик → фраза → Brief. -->
 <section class="bg-[#EFEAE0] px-6 md:px-10 pt-[120px] md:pt-[184px] pb-10 md:pb-32">
-  <div class="max-w-[1140px] mx-auto grid grid-cols-1 md:grid-cols-[6fr_5fr] gap-y-14 md:gap-x-32">
+  <div class="max-w-[1140px] mx-auto grid grid-cols-1 md:grid-cols-[7fr_5fr] gap-y-14 md:gap-x-40">
     <div class="md:col-start-2 md:row-start-1 w-full mx-auto">
       <Film src={project.verticalVideo} poster={project.verticalPoster} aspect="9/16" playY={project.verticalPlayY} playX={project.verticalPlayX} look={project.playLook} />
       <p class="text-[10px] leading-[15px] font-light tracking-[0.3em] pl-[0.3em] text-[#6B6458] uppercase text-center mt-6">{project.verticalEyebrow || "Vertical version"}</p>
@@ -133,7 +133,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
          фраза по центру пустого места над строкой про ИИ -->
     <div class="md:col-start-1 md:row-start-1 flex flex-col md:pb-[39px]">
       <div class="w-full md:max-w-[520px] mx-auto flex flex-col md:h-full">
-      <div class="md:flex-1 md:flex md:items-center md:justify-center"><div data-reveal class="text-center font-serif font-light text-[24px] md:text-[44px] leading-[1.45] md:leading-[1.35] text-[#8B6F47]">{phraseLines.map((l) => (<p class="hdr-shine" style="text-wrap: balance;">{l}</p>))}</div></div>
+      <div class="md:flex-1 md:flex md:flex-col md:items-center"><div class="hidden md:block" style="flex: 0.42 1 0"></div><div data-reveal class="text-center font-serif font-light text-[24px] md:text-[44px] leading-[1.45] md:leading-[1.35] text-[#8B6F47]">{phraseLines.map((l) => (<p class="hdr-shine" style="text-wrap: balance;">{l}</p>))}</div><div class="hidden md:block" style="flex: 0.58 1 0"></div></div>
       <div class="mt-14 md:mt-0">
         {project.heroNote && (
           <p data-reveal class="text-[10px] leading-[1.9] font-light tracking-[0.2em] [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase mb-8 md:mb-12">{project.heroNote}</p>
