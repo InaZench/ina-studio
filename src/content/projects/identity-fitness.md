@@ -4,7 +4,7 @@ client: Personal concept
 year: '2026'
 eyebrow: FITNESS CAMPAIGN
 caseNumber: '02'
-format: AI-generated social ad
+format: AI-generated
 delivery: '2026'
 objective: |-
   Your first week starts today.
