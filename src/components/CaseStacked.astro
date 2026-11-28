@@ -133,7 +133,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
          фраза по центру пустого места над строкой про ИИ -->
     <div class="md:col-start-1 md:row-start-1 flex flex-col md:pb-[39px]">
       <div class="w-full md:max-w-[520px] mx-auto md:mx-0 flex flex-col md:h-full md:-translate-x-[min(52px,max(12px,calc((100vw-1140px)/2-28px)))]">
-      <div class="md:flex-1 md:flex md:flex-col md:items-center"><div class="hidden md:block" style="flex: 0.3 1 0"></div><div data-reveal class="id-phrase text-center font-serif font-light text-[24px] md:text-[44px] leading-[1.45] md:leading-[1.35] text-[#8B6F47]">{phraseLines.map((l) => (<p class="hdr-shine" style="text-wrap: balance;">{l}</p>))}</div><div class="hidden md:block" style="flex: 0.7 1 0"></div></div>
+      <div class="md:flex-1 md:flex md:flex-col md:items-center"><div class="hidden md:block" style="flex: 0.3 1 0"></div><div data-reveal class="id-phrase text-center font-serif font-light text-[30px] md:text-[62px] leading-[1.2] md:leading-[1.12] text-[#8B6F47]">{phraseLines.map((l, i) => (<p class:list={["hdr-shine", i > 0 && "italic md:pl-[1.1em]"]} style="text-wrap: balance;">{l}</p>))}</div><div class="hidden md:block" style="flex: 0.7 1 0"></div></div>
       <div class="mt-14 md:mt-0">
         {project.heroNote && (
           <p data-reveal class="note-fit text-[10px] leading-[1.9] font-light tracking-[0.2em] [text-wrap:balance] text-center md:tracking-[0.18em] text-[#6B6458] uppercase mb-8 md:mb-12" style={`--n: ${project.heroNote.length}`}>{project.heroNote}</p>

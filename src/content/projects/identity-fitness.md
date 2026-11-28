@@ -7,7 +7,8 @@ caseNumber: '02'
 format: AI-generated social ad
 delivery: '2026'
 objective: |-
-  Your first week starts today.
+  Your first week
+  starts today.
 heroNote: AI-generated film — concept, generation and editing by INA
 verticalVideo: /videos/projects/Identity_Fitness_9x16.mp4
 verticalEyebrow: Vertical version
