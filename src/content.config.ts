@@ -20,6 +20,7 @@ const projects = defineCollection({
     nextProject: z.string().optional(),
     heroPoster: z.string().optional(),
     playLook: z.enum(['clear']).optional(), // 'clear' — прозрачная кнопка Play на всех роликах страницы
+    verticalPlayX: z.string().optional(), // 28.11.2026: кнопка Play левее/правее центра на вертикальной заставке
     verticalPlayY: z.string().optional(), // высота кнопки Play на вертикальной заставке (без уменьшения кнопки)
     heroPlayY: z.string().optional(), // высота кнопки Play на заставке (напр. '90%'), если по центру она закрывает продукт
     verticalPoster: z.string().optional(),
@@ -28,6 +29,8 @@ const projects = defineCollection({
     verticalTitle: z.string().optional(),
     verticalCaption: z.string().optional(),
     coverImage: z.string().optional(),
+    coverWide: z.string().optional(), // обложка 16:10 для карточки Next (если основная обложка — мозаика другого формата)
+    coverSquare: z.string().optional(), // обложка 1:1 для телефона на главной (если основная 3:4 плохо режется в квадрат)
     previewVideo: z.string().optional(), // короткая беззвучная петля 16:10 для живого превью в Next project
     pageLayout: z.enum(['classic', 'stacked']).optional(),
   }),

@@ -9,6 +9,7 @@ const cmsWork = cmsEntries.map((entry) => ({
   client: `${entry.data.eyebrow} — ${entry.data.year}`,
   slug: entry.id,
   coverImage: entry.data.coverImage,
+  coverSquare: entry.data.coverSquare,
 }));
 
 const selectedWork = cmsWork.slice(0, 4);
@@ -70,8 +71,8 @@ const selectedWork = cmsWork.slice(0, 4);
               }`}
             >
               <div
-                class="absolute inset-0 transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.045]"
-                style={project.coverImage ? `background-image: url('${project.coverImage}'); background-size: cover; background-position: center;` : ""}
+                class:list={["absolute inset-0 transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.045]", project.coverImage && "cover-bg"]}
+                style={project.coverImage ? `--cv: url('${project.coverImage}'); --cvs: url('${project.coverSquare || project.coverImage}'); background-size: cover; background-position: center;` : ""}
               ></div>
             </div>
             <h3 class="font-serif text-[24px] md:text-[26px] font-normal text-[#8B6F47] leading-tight group-hover:text-[#6E5636] transition-colors duration-700">
@@ -118,3 +119,9 @@ const selectedWork = cmsWork.slice(0, 4);
     </p>
   </section>
 </Layout>
+
+<style>
+  /* 28.11.2026 (по разрешению): на телефоне карточка квадратная — можно отдать отдельную квадратную обложку (coverSquare), на компьютере — основная */
+  .cover-bg { background-image: var(--cvs); }
+  @media (min-width: 768px) { .cover-bg { background-image: var(--cv); } }
+</style>

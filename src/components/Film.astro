@@ -2,7 +2,7 @@
 // Ролик с чистой заставкой и своей тонкой кнопкой Play.
 // Кнопки браузера (controls) убираются сразу при разборе страницы и возвращаются после запуска;
 // без JS ролик остаётся со стандартными кнопками. Логика клика — в Layout.astro ([data-film]).
-const { src, poster, aspect = "16/9", label = "Play film", playY, playSmall = false, look } = Astro.props;
+const { src, poster, aspect = "16/9", label = "Play film", playY, playX, playSmall = false, look } = Astro.props;
 // Живая заставка — как плитки на главной: рамка неподвижна, кадр-постер медленно приближается внутри неё
 // (4.5 % за 1.6 с, плавное торможение). Компьютер — при наведении, телефон — когда ролик на экране.
 // Во время просмотра фильма приближения нет. Логика — в Layout.astro, стили — global.css (.film.is-live).
@@ -14,7 +14,8 @@ const clear = look === "clear";
 // размер: маленькая — только на дне флакона (playSmall); все остальные — стандартные, как на странице телефона
 const size = playSmall ? "w-[26px] h-[26px] md:w-[44px] md:h-[44px]" : "w-[44px] h-[44px] md:w-[56px] md:h-[56px]";
 const icon = playSmall ? "w-[7px] h-[8px] md:w-[10px] md:h-[12px] ml-[1px] md:ml-[2px]" : "w-[10px] h-[12px] md:w-[13px] md:h-[15px] ml-[2px]";
-const pos = playY ? `position:absolute;left:50%;top:${playY};translate:-50% -50%;` : "";
+// playX (28.11.2026) — кнопка левее/правее центра, напр. на пустом фоне рядом с героем
+const pos = playY || playX ? `position:absolute;left:${playX || "50%"};top:${playY || "50%"};translate:-50% -50%;` : "";
 const tone = clear
   ? "border-white/80 bg-white/[0.04] backdrop-blur-[2px] shadow-[0_0_8px_rgba(20,50,56,0.14)] group-hover:bg-white/10 group-hover:border-white"
   : "border-white/80 bg-black/25 backdrop-blur-[3px] shadow-[0_0_28px_rgba(0,0,0,0.28)] group-hover:bg-black/15 group-hover:border-white";
