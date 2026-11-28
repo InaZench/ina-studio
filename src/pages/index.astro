@@ -64,7 +64,7 @@ const selectedWork = cmsWork.slice(0, 4);
             data-reveal
             style={`--d: ${(i % 2) * 180}ms`}
             href={`/${project.slug}/`}
-            class={`group block md:w-[calc(50%-32px)] ${i % 2 === 1 ? "md:self-end" : "md:self-start"}`}
+            class={`group block ${i % 2 === 1 ? "md:self-end md:w-[min(42%,calc((100vh-170px)*0.75))]" : "md:self-start md:w-[58%]"}`}
           >
             <!-- рамка неподвижна, при наведении картинка медленно приближается внутри неё -->
             <div
