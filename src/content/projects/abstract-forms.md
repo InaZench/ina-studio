@@ -20,5 +20,7 @@ verticalPoster: /images/projects/abstract-forms-poster-9x16.jpg
 coverImage: /images/projects/abstract-forms-cover.jpg
 previewVideo: /videos/previews/abstract-forms.mp4
 pageLayout: stacked
+heroPlayY: 72%
+verticalPlayY: 64%
 nextProject: goutte-d-aigue
 ---
