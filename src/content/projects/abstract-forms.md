@@ -1,12 +1,12 @@
 ---
 title: Abstract Forms
-client: Concept Project
+client: Personal concept
 year: '2026'
 eyebrow: 3D MOTION FILM
 caseNumber: '03'
 format: 3D motion film built in code
 tools: Remotion, Three.js, custom shaders
-delivery: Autumn 2026
+delivery: '2026'
 objective: |-
   Abstract Forms
 heroNote: Motion film made with code — concept, design and editing by INA

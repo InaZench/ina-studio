@@ -1,12 +1,12 @@
 ---
 title: From Morning to Night
-client: Concept Project
+client: Personal concept
 year: '2026'
 eyebrow: SMARTPHONE CAMPAIGN
 caseNumber: '04'
 format: AI-generated social ad
 tools: Higgsfield, custom compositing
-delivery: Autumn 2026
+delivery: '2026'
 objective: |-
   The whole city
   from morning to night

@@ -1,6 +1,6 @@
 ---
 title: Identity Fitness
-client: Concept Project
+client: Personal concept
 year: '2026'
 eyebrow: FITNESS CAMPAIGN
 caseNumber: '02'
