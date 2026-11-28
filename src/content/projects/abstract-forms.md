@@ -8,7 +8,7 @@ format: 3D motion film built in code
 tools: Remotion, Three.js, custom shaders
 delivery: Autumn 2026
 objective: |-
-  Four forms. Fourteen worlds. One rhythm.
+  Abstract Forms
 heroNote: Motion film made with code — concept, design and editing by INA
 heroVideo: /videos/projects/Abstract_Forms.mp4
 heroLabel: Horizontal version
