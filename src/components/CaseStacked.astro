@@ -47,8 +47,8 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
                Фраза — по смыслу на две строки (перенос в тексте проекта), ноты — каждая строка отдельным элементом. -->
           <div class="hidden md:flex flex-col flex-1">
             <div style="flex: 0.553 1 0"></div>
-            <!-- сдвиг = середина между краем экрана и вертикальным роликом минус центр колонки: 80px − (поле контейнера)/2 -->
-            <div data-reveal class:list={["max-w-[540px] mx-auto text-center font-serif font-light text-[#8B6F47]", bigPhrase ? "text-[56px] leading-[1.2]" : "text-[30px] leading-[1.55]"]} style="translate: clamp(-50px, calc(80px - max(40px, (100vw - 1140px) / 2) / 2), 60px) 0;">
+            <!-- 28.11.2026 (по просьбе): фраза на одной оси со строкой про ИИ и Brief (как на Identity): та же ширина 520 и тот же сдвиг к краю -->
+            <div data-reveal class:list={["w-full max-w-[520px] text-center font-serif font-light text-[#8B6F47]", bigPhrase ? "text-[56px] leading-[1.2]" : "text-[30px] leading-[1.55]"]} style="translate: calc(-1 * min(52px, max(12px, (100vw - 1140px) / 2 - 28px))) 0;">
               <p class="hdr-shine" style="text-wrap: balance;">{phraseLines.map((l, i) => (<>{i > 0 && <br />}{l}</>))}</p>
               {notesLines.length > 0 && (
                 <div class="mt-[1.55em]">{notesLines.map((l) => (<p style="text-wrap: balance;">{l}</p>))}</div>
