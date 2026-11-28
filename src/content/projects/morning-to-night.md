@@ -4,7 +4,7 @@ client: Personal concept
 year: '2026'
 eyebrow: SMARTPHONE CAMPAIGN
 caseNumber: '04'
-format: AI-generated
+format: AI-generated social ad
 delivery: '2026'
 objective: |-
   The whole city
