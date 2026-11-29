@@ -12,10 +12,10 @@ heroNote: Template — your name, colours and words
 heroVideo: /videos/projects/INA_Promo.mp4
 heroLabel: Horizontal version
 heroAspect: 16/9
-heroPoster: /images/projects/ina-promo-poster-16x9.jpg
+heroPoster: /images/projects/ina-promo-poster-16x9.jpg?v=3
 verticalVideo: /videos/projects/INA_Promo_9x16.mp4
 verticalEyebrow: Vertical version
-verticalPoster: /images/projects/ina-promo-poster-9x16.jpg?v=2
+verticalPoster: /images/projects/ina-promo-poster-9x16.jpg?v=3
 extraVideo: /videos/projects/INA_Promo_9x16_ru.mp4
 extraPoster: /images/projects/ina-promo-poster-9x16-ru.jpg?v=2
 extraLabel: Russian version
