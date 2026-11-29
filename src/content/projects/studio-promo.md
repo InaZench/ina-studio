@@ -8,7 +8,7 @@ format: Kinetic typography promo
 delivery: '2026'
 objective: |-
   Your brand, in motion.
-heroNote: Template — your name, colours and words in place of INA
+heroNote: Template — your name, colours and words
 heroVideo: /videos/projects/INA_Promo.mp4
 heroLabel: Horizontal version
 heroAspect: 16/9

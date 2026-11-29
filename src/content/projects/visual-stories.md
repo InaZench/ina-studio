@@ -8,7 +8,7 @@ format: Animated website header
 delivery: '2026'
 objective: |-
   Your website, alive.
-heroNote: Template — your name, colours and words in place of INA
+heroNote: Template — your name, colours and words
 heroVideo: /videos/projects/Visual_Stories.mp4
 heroLabel: Website version
 heroAspect: 12/5
