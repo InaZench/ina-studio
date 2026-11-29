@@ -13,7 +13,8 @@ const cmsWork = cmsEntries.map((entry) => ({
   coverSquare: entry.data.coverSquare,
 }));
 
-const selectedWork = cmsWork.slice(0, 4);
+// 29.11.2026 (по просьбе): на главной все работы (было 4), порядок прежний, новые — в конце
+const selectedWork = cmsWork;
 ---
 
 <Layout title="INA — Visual stories for brands">
