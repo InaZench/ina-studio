@@ -17,7 +17,7 @@ verticalVideo: /videos/projects/INA_Promo_9x16.mp4
 verticalEyebrow: Vertical version
 verticalPoster: /images/projects/ina-promo-poster-9x16.jpg
 extraVideo: /videos/projects/INA_Promo_9x16_ru.mp4
-extraPoster: /images/projects/ina-promo-poster-9x16-ru.jpg
+extraPoster: /images/projects/ina-promo-poster-9x16-ru.jpg?v=2
 extraLabel: Russian version
 homeTitle: Kinetic Promo
 homeSubtitle: Sample for brands
