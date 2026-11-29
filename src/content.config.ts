@@ -25,6 +25,9 @@ const projects = defineCollection({
     heroPlayY: z.string().optional(), // высота кнопки Play на заставке (напр. '90%'), если по центру она закрывает продукт
     verticalPoster: z.string().optional(),
     verticalVideo: z.string().optional(),
+    extraVideo: z.string().optional(), // 29.11.2026: третий ролик под разворотом (напр. русская вертикальная версия)
+    extraPoster: z.string().optional(),
+    extraLabel: z.string().optional(),
     verticalEyebrow: z.string().optional(),
     verticalTitle: z.string().optional(),
     verticalCaption: z.string().optional(),

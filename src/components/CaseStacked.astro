@@ -38,7 +38,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
         )}
       </div>
     )}
-    {project.verticalVideo ? (
+    {project.verticalVideo ? (<>
       <div class="grid grid-cols-1 md:grid-cols-[7fr_5fr] gap-y-14 md:gap-y-0 md:gap-x-40 mt-14 md:mt-32">
         <!-- как на странице телефона: строка про ИИ и Brief сдвинуты на 52 px к краю, низ Brief — на 58 px ниже подписи вертикального ролика -->
         <div class="flex flex-col md:justify-between md:col-start-1 md:row-start-1">
@@ -88,7 +88,14 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
           <p class="text-[10px] leading-[15px] font-light tracking-[0.3em] pl-[0.3em] text-[#6B6458] uppercase text-center mt-6">{project.verticalEyebrow || "Vertical version"}</p>
         </div>
       </div>
-    ) : (
+      {/* 29.11.2026: третий ролик (напр. русская вертикальная версия) — под разворотом, по центру, шириной как вертикальный ролик */}
+      {project.extraVideo && (
+        <div class="mt-14 md:mt-32 mx-auto w-[66%] md:w-[calc((100%-160px)*5/12)]">
+          <Film src={project.extraVideo} poster={project.extraPoster} aspect="9/16" playY={project.verticalPlayY} look={project.playLook} />
+          <p class="text-[10px] leading-[15px] font-light tracking-[0.3em] pl-[0.3em] text-[#6B6458] uppercase text-center mt-6">{project.extraLabel || "Vertical version"}</p>
+        </div>
+      )}
+    </>) : (
       <div class="flex flex-col items-center mt-14 md:mt-28">
         <div class="hidden md:block mb-24"><p data-reveal class="hidden md:block max-w-[540px] mx-auto text-center font-serif font-light text-[30px] leading-[1.55] text-[#8B6F47] whitespace-pre-line" style="text-wrap: balance;">{project.objective}</p></div>
         <div class="flex flex-col w-full md:max-w-[520px]">
