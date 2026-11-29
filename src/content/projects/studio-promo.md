@@ -15,7 +15,7 @@ heroAspect: 16/9
 heroPoster: /images/projects/ina-promo-poster-16x9.jpg
 verticalVideo: /videos/projects/INA_Promo_9x16.mp4
 verticalEyebrow: Vertical version
-verticalPoster: /images/projects/ina-promo-poster-9x16.jpg
+verticalPoster: /images/projects/ina-promo-poster-9x16.jpg?v=2
 extraVideo: /videos/projects/INA_Promo_9x16_ru.mp4
 extraPoster: /images/projects/ina-promo-poster-9x16-ru.jpg?v=2
 extraLabel: Russian version
