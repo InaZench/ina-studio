@@ -21,9 +21,9 @@ extraPoster: /images/projects/ina-promo-poster-9x16-ru.jpg?v=2
 extraLabel: Russian version
 homeTitle: Kinetic Promo
 homeSubtitle: Sample for brands
-coverImage: /images/projects/ina-promo-cover.jpg
+coverImage: /images/projects/ina-promo-cover-home.jpg
 coverWide: /images/projects/ina-promo-cover-16x10.jpg
-coverSquare: /images/projects/ina-promo-cover-1x1.jpg
+coverSquare: /images/projects/ina-promo-cover-home-1x1.jpg
 previewVideo: /videos/previews/ina-promo.mp4
 pageLayout: stacked
 nextProject: visual-stories
