@@ -7,7 +7,7 @@ caseNumber: '06'
 format: Animated website header
 delivery: '2026'
 objective: |-
-  Your website, alive.
+  Your brand, in motion.
 heroNote: Template — your name, colours and words
 heroVideo: /videos/projects/Visual_Stories.mp4
 heroLabel: Website version
