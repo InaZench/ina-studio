@@ -23,4 +23,5 @@ coverWide: /images/projects/visual-stories-cover-home.jpg
 previewVideo: /videos/previews/visual-stories.mp4?v=2
 pageLayout: stacked
 nextProject: jewellery-film
+homeShape: wide
 ---

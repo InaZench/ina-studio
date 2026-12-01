@@ -18,5 +18,6 @@ coverSquare: /images/projects/jewellery-film-cover-1x1.jpg
 previewVideo: /videos/previews/jewellery-film.mp4
 pageLayout: stacked
 homeOrder: 1
-nextProject: abstract-forms
+nextProject: identity-fitness
+homeShape: wide
 ---
