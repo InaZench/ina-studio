@@ -3,7 +3,8 @@ import Layout from "../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
 
-const cmsEntries = await getCollection("projects");
+// 01.12.2026 (по просьбе): «Jewellery Film» первым на главной — карточки с homeOrder идут впереди, остальные в прежнем порядке
+const cmsEntries = (await getCollection("projects")).map((e, i) => ({ e, i })).sort((a, b) => (a.e.data.homeOrder ?? 1000 + a.i) - (b.e.data.homeOrder ?? 1000 + b.i)).map(({ e }) => e);
 const cmsWork = cmsEntries.map((entry) => ({
   // 28.11.2026 (по просьбе): под обложкой год не пишем; у карточки может быть своё название/подпись (homeTitle / homeSubtitle)
   title: entry.data.homeTitle || entry.data.title,

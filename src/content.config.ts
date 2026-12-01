@@ -38,6 +38,7 @@ const projects = defineCollection({
     coverSquare: z.string().optional(), // обложка 1:1 для телефона на главной (если основная 3:4 плохо режется в квадрат)
     previewVideo: z.string().optional(), // короткая беззвучная петля 16:10 для живого превью в Next project
     pageLayout: z.enum(['classic', 'stacked']).optional(),
+    homeOrder: z.number().optional(), // 01.12.2026 (по просьбе): место на главной; без него — прежний порядок после закреплённых
   }),
 });
 
