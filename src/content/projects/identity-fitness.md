@@ -22,5 +22,4 @@ previewVideo: /videos/previews/identity-fitness.mp4
 pageLayout: stacked
 nextProject: morning-to-night
 homeOrder: 2
-homeShape: tall
 ---

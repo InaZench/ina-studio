@@ -22,5 +22,5 @@ pageLayout: stacked
 heroPlayY: 72%
 verticalPlayY: 64%
 nextProject: studio-promo
-homeShape: wide
+coverTall: /images/projects/abstract-forms-cover-3x4.jpg
 ---

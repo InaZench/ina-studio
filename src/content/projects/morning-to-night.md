@@ -22,5 +22,4 @@ previewVideo: /videos/previews/morning-to-night.mp4
 pageLayout: stacked
 nextProject: abstract-forms
 homeOrder: 3
-homeShape: wide
 ---
