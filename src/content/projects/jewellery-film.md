@@ -13,8 +13,8 @@ heroVideo: /videos/projects/Jewellery_Film.mp4
 heroLabel: Horizontal version
 heroAspect: 16/9
 heroPoster: /images/projects/jewellery-film-poster-16x9.jpg?v=4
-coverImage: /images/projects/jewellery-film-cover.jpg
-coverSquare: /images/projects/jewellery-film-cover-1x1.jpg
+coverImage: /images/projects/jewellery-film-cover.jpg?v=2
+coverSquare: /images/projects/jewellery-film-cover-1x1.jpg?v=2
 previewVideo: /videos/previews/jewellery-film.mp4
 pageLayout: stacked
 homeOrder: 1
