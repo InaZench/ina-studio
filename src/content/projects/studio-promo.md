@@ -12,15 +12,15 @@ heroNote: Template — your name, colours and words
 heroVideo: /videos/projects/INA_Promo.mp4
 heroLabel: Horizontal version
 heroAspect: 16/9
-heroPoster: /images/projects/ina-promo-poster-16x9.jpg?v=4
+heroPoster: /images/projects/ina-promo-poster-16x9.jpg?v=5
 verticalVideo: /videos/projects/INA_Promo_9x16.mp4
 verticalEyebrow: Vertical version
-verticalPoster: /images/projects/ina-promo-poster-9x16.jpg?v=4
+verticalPoster: /images/projects/ina-promo-poster-9x16.jpg?v=5
 homeTitle: Kinetic Promo
 homeSubtitle: Sample for brands
-coverImage: /images/projects/ina-promo-cover-home.jpg
-coverWide: /images/projects/ina-promo-cover-16x10.jpg
-coverSquare: /images/projects/ina-promo-cover-home-1x1.jpg
+coverImage: /images/projects/ina-promo-cover-home.jpg?v=2
+coverWide: /images/projects/ina-promo-cover-16x10.jpg?v=2
+coverSquare: /images/projects/ina-promo-cover-home-1x1.jpg?v=2
 previewVideo: /videos/previews/ina-promo.mp4
 pageLayout: stacked
 nextProject: visual-stories
