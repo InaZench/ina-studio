@@ -12,17 +12,17 @@ heroNote: AI-made film — concept, code and editing by INA
 heroVideo: /videos/projects/Abstract_Forms.mp4
 heroLabel: Horizontal version
 heroAspect: 16/9
-heroPoster: /images/projects/abstract-forms-poster-16x9.jpg?v=3
+heroPoster: /images/projects/abstract-forms-poster-16x9.jpg?v=4
 verticalVideo: /videos/projects/Abstract_Forms_9x16.mp4
 verticalEyebrow: Vertical version
-verticalPoster: /images/projects/abstract-forms-poster-9x16.jpg?v=3
-coverImage: /images/projects/abstract-forms-cover.jpg?v=3
+verticalPoster: /images/projects/abstract-forms-poster-9x16.jpg?v=4
+coverImage: /images/projects/abstract-forms-cover.jpg?v=4
 previewVideo: /videos/previews/abstract-forms.mp4
 pageLayout: stacked
 heroPlayY: 72%
 verticalPlayY: 64%
 playLook: light
 nextProject: studio-promo
-coverTall: /images/projects/abstract-forms-cover-3x4.jpg?v=3
-coverSquare: /images/projects/abstract-forms-cover-1x1.jpg?v=3
+coverTall: /images/projects/abstract-forms-cover-3x4.jpg?v=4
+coverSquare: /images/projects/abstract-forms-cover-1x1.jpg?v=4
 ---
