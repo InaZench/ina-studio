@@ -21,6 +21,7 @@ previewVideo: /videos/previews/abstract-forms.mp4
 pageLayout: stacked
 heroPlayY: 72%
 verticalPlayY: 64%
+playLook: light
 nextProject: studio-promo
 coverTall: /images/projects/abstract-forms-cover-3x4.jpg?v=3
 coverSquare: /images/projects/abstract-forms-cover-1x1.jpg?v=3

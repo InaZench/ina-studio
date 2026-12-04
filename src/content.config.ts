@@ -19,7 +19,7 @@ const projects = defineCollection({
     tools: z.string().optional(),
     nextProject: z.string().optional(),
     heroPoster: z.string().optional(),
-    playLook: z.enum(['clear']).optional(), // 'clear' — прозрачная кнопка Play на всех роликах страницы
+    playLook: z.enum(['clear', 'light']).optional(), // 'clear' — прозрачная кнопка Play на всех роликах страницы; 'light' — сразу светлая, как при наведении (Abstract Forms, 04.12.2026)
     verticalPlayX: z.string().optional(), // 28.11.2026: кнопка Play левее/правее центра на вертикальной заставке
     verticalPlayY: z.string().optional(), // высота кнопки Play на вертикальной заставке (без уменьшения кнопки)
     heroPlayY: z.string().optional(), // высота кнопки Play на заставке (напр. '90%'), если по центру она закрывает продукт
