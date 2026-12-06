@@ -17,6 +17,7 @@ coverImage: /images/projects/jewellery-film-cover.jpg?v=2
 coverSquare: /images/projects/jewellery-film-cover-1x1.jpg?v=2
 previewVideo: /videos/previews/jewellery-film.mp4
 pageLayout: stacked
+playLook: light
 homeOrder: 1
 nextProject: identity-fitness
 ---
