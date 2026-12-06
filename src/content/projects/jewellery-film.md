@@ -15,7 +15,7 @@ heroAspect: 16/9
 heroPoster: /images/projects/jewellery-film-poster-16x9.jpg?v=5
 coverImage: /images/projects/jewellery-film-cover.jpg?v=3
 coverSquare: /images/projects/jewellery-film-cover-1x1.jpg?v=3
-previewVideo: /videos/previews/jewellery-film.mp4?v=23
+previewVideo: /videos/previews/jewellery-film.mp4?v=24
 pageLayout: stacked
 playLook: light
 homeOrder: 1
