@@ -19,7 +19,6 @@ verticalPoster: /images/projects/abstract-forms-poster-9x16.jpg?v=6
 coverImage: /images/projects/abstract-forms-cover.jpg?v=6
 previewVideo: /videos/previews/abstract-forms.mp4
 pageLayout: stacked
-playLook: light
 nextProject: studio-promo
 coverTall: /images/projects/abstract-forms-cover-3x4.jpg?v=6
 coverSquare: /images/projects/abstract-forms-cover-1x1.jpg?v=6
