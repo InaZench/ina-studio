@@ -9,11 +9,11 @@ delivery: '2026'
 objective: |-
   Your brand, in motion.
 heroNote: Template — your name, colours and words
-heroVideo: /videos/projects/Visual_Stories.mp4?v=3
+heroVideo: /videos/projects/Visual_Stories.mp4?v=4
 heroLabel: Website version
 heroAspect: 12/5
 heroPoster: /images/projects/visual-stories-poster-12x5.jpg?v=5
-verticalVideo: /videos/projects/Visual_Stories_9x16.mp4?v=3
+verticalVideo: /videos/projects/Visual_Stories_9x16.mp4?v=4
 verticalEyebrow: Vertical version
 verticalPoster: /images/projects/visual-stories-poster-9x16.jpg?v=4
 homeTitle: Animated Header
