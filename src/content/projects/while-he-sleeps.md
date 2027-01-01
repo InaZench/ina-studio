@@ -17,8 +17,8 @@ heroPoster: /images/projects/while-he-sleeps-poster-16x9.jpg
 heroPlayY: 92.5%
 homeTitle: While He Sleeps
 homeSubtitle: Animated comic
-coverImage: /images/projects/while-he-sleeps-poster-16x9.jpg
-coverAspect: 16/9
+coverImage: /images/projects/while-he-sleeps-cover.jpg
+coverAspect: 16/10
 previewVideo: /videos/previews/while-he-sleeps.mp4
 pageLayout: stacked
 nextProject: morning-to-night

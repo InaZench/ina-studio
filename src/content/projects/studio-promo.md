@@ -24,4 +24,5 @@ coverSquare: /images/projects/ina-promo-cover-home-1x1.jpg?v=4
 previewVideo: /videos/previews/ina-promo.mp4
 pageLayout: stacked
 nextProject: visual-stories
+homeShape: wide
 ---

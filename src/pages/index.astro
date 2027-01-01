@@ -15,10 +15,12 @@ const cmsWork = cmsEntries.map((entry) => ({
   coverWide: entry.data.coverWide,
   coverTall: entry.data.coverTall,
   coverAspect: entry.data.coverAspect,
+  homeShape: entry.data.homeShape,
 }));
 
 // 29.11.2026 (по просьбе): на главной все работы (было 4), порядок прежний, новые — в конце
-const selectedWork = cmsWork;
+// 01.01.2027: сторона карточки — по порядку, форма (широкая / узкая) — по homeShape, без него тоже по порядку
+const selectedWork = cmsWork.map((p, i) => ({ ...p, wide: p.homeShape ? p.homeShape === "wide" : i % 2 === 0 }));
 // 01.01.2027 (по просьбе): у работ с coverAspect утверждённая обложка видна целиком, без обрезки — рамка по её формату
 const isTall = (a) => { const [w, h] = a.split("/").map(Number); return h > w; };
 ---
@@ -75,19 +77,19 @@ const isTall = (a) => { const [w, h] = a.split("/").map(Number); return h > w; }
             class={`group block ${i % 2 === 1 ? "md:self-end" : "md:self-start"} ${
               project.coverAspect
                 ? (isTall(project.coverAspect) ? "md:w-[min(42%,calc((100vh-170px)*0.5625))]" : "md:w-[58%]")
-                : (i % 2 === 1 ? "md:w-[min(42%,calc((100vh-170px)*0.75))]" : "md:w-[58%]")
+                : (project.wide ? "md:w-[58%]" : "md:w-[min(42%,calc((100vh-170px)*0.75))]")
             }`}
           >
             <!-- рамка неподвижна, при наведении картинка медленно приближается внутри неё -->
             <div
               class={`relative bg-[#1A1A1A] overflow-hidden mb-6 ${
-                project.coverAspect ? "" : i % 2 === 0 ? "aspect-[16/10]" : "aspect-[1/1] md:aspect-[3/4]"
+                project.coverAspect ? "" : project.wide ? "aspect-[16/10]" : "aspect-[1/1] md:aspect-[3/4]"
               }`}
               style={project.coverAspect ? `aspect-ratio: ${project.coverAspect};` : undefined}
             >
               <div
                 class:list={["absolute inset-0 transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.045]", project.coverImage && "cover-bg"]}
-                style={project.coverImage ? `--cv: url('${(i % 2 === 0 ? project.coverWide : project.coverTall) || project.coverImage}'); --cvs: url('${project.coverSquare || project.coverImage}'); background-size: cover; background-position: center;` : ""}
+                style={project.coverImage ? `--cv: url('${(project.wide ? project.coverWide : project.coverTall) || project.coverImage}'); --cvs: url('${project.coverSquare || project.coverImage}'); background-size: cover; background-position: center;` : ""}
               ></div>
             </div>
             <h3 class="font-serif text-[30px] md:text-[34px] font-normal text-[#8B6F47] leading-tight group-hover:text-[#6E5636] transition-colors duration-700">

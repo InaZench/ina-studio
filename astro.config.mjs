@@ -7,10 +7,12 @@ export default defineConfig({
   // 22.11.2026: страницы проектов перенесены с /work/<проект>/ на /<проект>/ — старые адреса ведут на новые
   redirects: {
     '/work': '/', '/about': '/', '/contact': '/',
-    '/work/cendreline': '/abstract-forms/',
-    // 28.11.2026: проект Cendreline снят с сайта, вместо него Abstract Forms
-    '/cendreline': '/abstract-forms/',
-    '/work/abstract-forms': '/abstract-forms/',
+    '/work/cendreline': '/cendreline-goutte-d-aigue/',
+    // 28.11.2026: проект Cendreline снят с сайта; 01.01.2027 — новая работа Cendreline & Goutte d’Aigue
+    '/cendreline': '/cendreline-goutte-d-aigue/',
+    '/work/abstract-forms': '/5-ai-agents/',
+    // 01.01.2027: проект Abstract Forms снят с сайта
+    '/abstract-forms': '/5-ai-agents/',
     '/work/goutte-d-aigue': '/cendreline-goutte-d-aigue/',
     // 28.11.2026: проект Goutte d’Aigue снят с сайта; 01.01.2027 — новая работа Cendreline & Goutte d’Aigue
     '/goutte-d-aigue': '/cendreline-goutte-d-aigue/',
