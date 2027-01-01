@@ -11,11 +11,15 @@ export default defineConfig({
     // 28.11.2026: проект Cendreline снят с сайта, вместо него Abstract Forms
     '/cendreline': '/abstract-forms/',
     '/work/abstract-forms': '/abstract-forms/',
-    '/work/goutte-d-aigue': '/identity-fitness/',
-    // 28.11.2026: проект Goutte d’Aigue снят с сайта, вместо него Identity Fitness
-    '/goutte-d-aigue': '/identity-fitness/',
-    '/work/identity-fitness': '/identity-fitness/',
+    '/work/goutte-d-aigue': '/cendreline-goutte-d-aigue/',
+    // 28.11.2026: проект Goutte d’Aigue снят с сайта; 01.01.2027 — новая работа Cendreline & Goutte d’Aigue
+    '/goutte-d-aigue': '/cendreline-goutte-d-aigue/',
+    '/work/identity-fitness': '/while-he-sleeps/',
+    // 01.01.2027: проект Identity Fitness снят с сайта, вместо него While He Sleeps
+    '/identity-fitness': '/while-he-sleeps/',
     '/work/morning-to-night': '/morning-to-night/',
+    // 01.01.2027: проект Jewellery Film снят с сайта, вместо него Cendreline & Goutte d’Aigue
+    '/jewellery-film': '/cendreline-goutte-d-aigue/',
   },
   // 22.11.2026: стили встраиваются в каждую страницу — после обновления сайта старая страница из кэша
   // браузера (до 10 мин) не ссылается на удалённый CSS-файл и не открывается «без оформления»

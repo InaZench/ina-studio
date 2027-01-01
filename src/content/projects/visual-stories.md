@@ -22,6 +22,6 @@ coverImage: /images/projects/visual-stories-cover-home.jpg?v=4
 coverWide: /images/projects/visual-stories-cover-home.jpg?v=4
 previewVideo: /videos/previews/visual-stories.mp4?v=4
 pageLayout: stacked
-nextProject: jewellery-film
+nextProject: 5-ai-agents
 coverTall: /images/projects/visual-stories-cover.jpg?v=5
 ---
