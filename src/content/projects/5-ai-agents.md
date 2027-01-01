@@ -20,5 +20,5 @@ coverAspect: 9/16
 previewVideo: /videos/previews/5-ai-agents.mp4
 pageLayout: stacked
 nextProject: cendreline-goutte-d-aigue
-homeOrder: 2000
+homeOrder: 6
 ---

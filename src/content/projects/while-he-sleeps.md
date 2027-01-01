@@ -21,6 +21,6 @@ coverImage: /images/projects/while-he-sleeps-cover.jpg
 coverAspect: 16/10
 previewVideo: /videos/previews/while-he-sleeps.mp4
 pageLayout: stacked
-nextProject: morning-to-night
+nextProject: visual-stories
 homeOrder: 2
 ---

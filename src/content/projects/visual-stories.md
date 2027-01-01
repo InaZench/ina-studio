@@ -22,7 +22,8 @@ coverImage: /images/projects/visual-stories-cover-home.jpg?v=4
 coverWide: /images/projects/visual-stories-cover-home.jpg?v=4
 previewVideo: /videos/previews/visual-stories.mp4?v=4
 pageLayout: stacked
-nextProject: 5-ai-agents
+nextProject: studio-promo
+homeOrder: 3
 homeShape: tall
 coverTall: /images/projects/visual-stories-cover.jpg?v=5
 ---
