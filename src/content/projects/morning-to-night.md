@@ -21,5 +21,6 @@ coverImage: /images/projects/morning-to-night-cover.jpg
 previewVideo: /videos/previews/morning-to-night.mp4
 pageLayout: stacked
 nextProject: 5-ai-agents
-homeOrder: 5
+homeOrder: 4
+homeShape: wide
 ---

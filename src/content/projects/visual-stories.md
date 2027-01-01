@@ -22,7 +22,7 @@ coverImage: /images/projects/visual-stories-cover-home.jpg?v=4
 coverWide: /images/projects/visual-stories-cover-home.jpg?v=4
 previewVideo: /videos/previews/visual-stories.mp4?v=4
 pageLayout: stacked
-nextProject: studio-promo
+nextProject: morning-to-night
 homeOrder: 3
 homeShape: tall
 coverTall: /images/projects/visual-stories-cover.jpg?v=5

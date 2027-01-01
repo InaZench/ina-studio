@@ -19,6 +19,6 @@ coverImage: /images/projects/5-ai-agents-poster-9x16.jpg
 coverAspect: 9/16
 previewVideo: /videos/previews/5-ai-agents.mp4
 pageLayout: stacked
-nextProject: cendreline-goutte-d-aigue
-homeOrder: 6
+nextProject: studio-promo
+homeOrder: 5
 ---
