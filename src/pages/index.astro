@@ -76,7 +76,7 @@ const isTall = (a) => { const [w, h] = a.split("/").map(Number); return h > w; }
             style={`--d: ${(i % 2) * 180}ms`}
             href={`/${project.slug}/`}
             class={`group block ${i % 2 === 1 ? "md:self-end" : "md:self-start"} ${
-              (project.coverAspect ? !isTall(project.coverAspect) : project.wide) ? "md:w-[58%]" : project.coverAspect ? "md:w-[min(42%,calc((100vh-180px)*0.5625))]" : "md:w-[min(42%,calc((100vh-170px)*0.75))]"
+              project.coverAspect === "4/3" ? "md:w-[min(58%,calc((100vh-180px)*1.3333))]" : (project.coverAspect ? !isTall(project.coverAspect) : project.wide) ? "md:w-[58%]" : project.coverAspect ? "md:w-[min(42%,calc((100vh-180px)*0.5625))]" : "md:w-[min(42%,calc((100vh-170px)*0.75))]"
             }`}
           >
             <!-- рамка неподвижна, при наведении картинка медленно приближается внутри неё -->

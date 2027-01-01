@@ -15,8 +15,8 @@ verticalPoster: /images/projects/cendreline-goutte-d-aigue-poster-9x16.jpg
 verticalPlayY: 91%
 homeTitle: Cendreline & Goutte d’Aigue
 homeSubtitle: Luxury Fragrance Collection
-coverImage: /images/projects/cendreline-goutte-d-aigue-poster-9x16.jpg
-coverAspect: 9/16
+coverImage: /images/projects/cendreline-goutte-d-aigue-cover-4x3.jpg
+coverAspect: 4/3
 previewVideo: /videos/previews/cendreline-goutte-d-aigue.mp4
 pageLayout: stacked
 nextProject: while-he-sleeps
