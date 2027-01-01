@@ -15,7 +15,8 @@ verticalPoster: /images/projects/5-ai-agents-poster-9x16.jpg
 verticalPlayY: 94%
 homeTitle: 5 AI Agents
 homeSubtitle: 3D animation
-coverImage: /images/projects/5-ai-agents-cover.jpg
+coverImage: /images/projects/5-ai-agents-poster-9x16.jpg
+coverAspect: 9/16
 previewVideo: /videos/previews/5-ai-agents.mp4
 pageLayout: stacked
 nextProject: cendreline-goutte-d-aigue

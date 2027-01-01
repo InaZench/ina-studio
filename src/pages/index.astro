@@ -14,10 +14,13 @@ const cmsWork = cmsEntries.map((entry) => ({
   coverSquare: entry.data.coverSquare,
   coverWide: entry.data.coverWide,
   coverTall: entry.data.coverTall,
+  coverAspect: entry.data.coverAspect,
 }));
 
 // 29.11.2026 (по просьбе): на главной все работы (было 4), порядок прежний, новые — в конце
 const selectedWork = cmsWork;
+// 01.01.2027 (по просьбе): у работ с coverAspect утверждённая обложка видна целиком, без обрезки — рамка по её формату
+const isTall = (a) => { const [w, h] = a.split("/").map(Number); return h > w; };
 ---
 
 <Layout title="INA — Visual stories for brands">
@@ -69,13 +72,18 @@ const selectedWork = cmsWork;
             data-reveal
             style={`--d: ${(i % 2) * 180}ms`}
             href={`/${project.slug}/`}
-            class={`group block ${i % 2 === 1 ? "md:self-end md:w-[min(42%,calc((100vh-170px)*0.75))]" : "md:self-start md:w-[58%]"}`}
+            class={`group block ${i % 2 === 1 ? "md:self-end" : "md:self-start"} ${
+              project.coverAspect
+                ? (isTall(project.coverAspect) ? "md:w-[min(42%,calc((100vh-170px)*0.5625))]" : "md:w-[58%]")
+                : (i % 2 === 1 ? "md:w-[min(42%,calc((100vh-170px)*0.75))]" : "md:w-[58%]")
+            }`}
           >
             <!-- рамка неподвижна, при наведении картинка медленно приближается внутри неё -->
             <div
               class={`relative bg-[#1A1A1A] overflow-hidden mb-6 ${
-                i % 2 === 0 ? "aspect-[16/10]" : "aspect-[1/1] md:aspect-[3/4]"
+                project.coverAspect ? "" : i % 2 === 0 ? "aspect-[16/10]" : "aspect-[1/1] md:aspect-[3/4]"
               }`}
+              style={project.coverAspect ? `aspect-ratio: ${project.coverAspect};` : undefined}
             >
               <div
                 class:list={["absolute inset-0 transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.045]", project.coverImage && "cover-bg"]}

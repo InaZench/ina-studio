@@ -236,7 +236,7 @@ const notesLines = notes.split("\n").map((l) => l.trim()).filter(Boolean);
     {next.data.coverImage && (
       <!-- обложка — всегда в 106 px за стрелкой (одинаково на всех страницах, образец — Goutte d'Aigue → From Morning to Night);
            при наведении поверх неё плавно проявляется живое превью (петля без звука, play/pause — в Layout.astro) -->
-      <div class="hidden md:block relative overflow-hidden md:ml-[106px] w-[220px] shrink-0 bg-[#1A1A1A]" style={`aspect-ratio: 16/10; background-image: url('${next.data.coverWide || next.data.coverImage}'); background-size: cover; background-position: center;`}>
+      <div class="hidden md:block relative overflow-hidden md:ml-[106px] shrink-0 bg-[#1A1A1A]" style={`${next.data.coverAspect ? `height: 137.5px; aspect-ratio: ${next.data.coverAspect};` : 'width: 220px; aspect-ratio: 16/10;'} background-image: url('${next.data.coverWide || next.data.coverImage}'); background-size: cover; background-position: center;`}>
         {next.data.previewVideo && (
           <video
             data-preview
